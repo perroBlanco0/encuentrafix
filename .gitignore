@@ -1,0 +1,6 @@
+node_modules/
+.env
+data/seen-bounties.json
+*.log
+.DS_Store
+*.tmp
